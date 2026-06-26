@@ -1,0 +1,13 @@
+{
+  "name": "notification-app-be",
+  "version": "1.0.0",
+  "description": "Notification App - Priority Inbox Stage 6",
+  "main": "priority_inbox.js",
+  "scripts": {
+    "start": "node priority_inbox.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "logging-middleware": "file:../logging-middleware"
+  }
+}

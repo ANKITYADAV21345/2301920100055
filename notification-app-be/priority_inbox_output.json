@@ -1,0 +1,92 @@
+[
+  {
+    "id": "f9862ebe-8fc5-4714-ad12-ac2776d9afef",
+    "type": "Placement",
+    "message": "Microsoft Corporation hiring",
+    "timestamp": "2026-06-26 02:40:46",
+    "weight": 3,
+    "unixSeconds": 1782421846,
+    "priorityScore": 1782681046
+  },
+  {
+    "id": "2c79835a-e1b0-4e54-b328-bfdb8817d530",
+    "type": "Placement",
+    "message": "Alphabet Inc. Class C hiring",
+    "timestamp": "2026-06-26 02:10:55",
+    "weight": 3,
+    "unixSeconds": 1782420055,
+    "priorityScore": 1782679255
+  },
+  {
+    "id": "0fa3ba1c-1f89-4854-bfd4-714cf19f3072",
+    "type": "Placement",
+    "message": "Amgen Inc. hiring",
+    "timestamp": "2026-06-25 20:40:10",
+    "weight": 3,
+    "unixSeconds": 1782400210,
+    "priorityScore": 1782659410
+  },
+  {
+    "id": "78a4722c-fe82-4755-ae42-f774147b3ca6",
+    "type": "Placement",
+    "message": "Marriott International Inc. hiring",
+    "timestamp": "2026-06-25 20:09:52",
+    "weight": 3,
+    "unixSeconds": 1782398392,
+    "priorityScore": 1782657592
+  },
+  {
+    "id": "72f36323-5ea6-4212-985c-8f5fb88fa2a6",
+    "type": "Placement",
+    "message": "Meta Platforms Inc. hiring",
+    "timestamp": "2026-06-25 18:40:28",
+    "weight": 3,
+    "unixSeconds": 1782393028,
+    "priorityScore": 1782652228
+  },
+  {
+    "id": "08958491-c6f7-4186-bce3-c184ab4a61c9",
+    "type": "Placement",
+    "message": "Alphabet Inc. Class A hiring",
+    "timestamp": "2026-06-25 15:41:13",
+    "weight": 3,
+    "unixSeconds": 1782382273,
+    "priorityScore": 1782641473
+  },
+  {
+    "id": "1516896d-2e85-4353-bd5f-f21224862e6e",
+    "type": "Placement",
+    "message": "Nvidia Corporation hiring",
+    "timestamp": "2026-06-25 13:08:40",
+    "weight": 3,
+    "unixSeconds": 1782373120,
+    "priorityScore": 1782632320
+  },
+  {
+    "id": "617d943b-8ba2-4130-bb75-646cb4fc148c",
+    "type": "Placement",
+    "message": "PayPal Holdings Inc. hiring",
+    "timestamp": "2026-06-25 06:39:07",
+    "weight": 3,
+    "unixSeconds": 1782349747,
+    "priorityScore": 1782608947
+  },
+  {
+    "id": "e68b3124-4dc7-4365-9e85-61c231aad454",
+    "type": "Placement",
+    "message": "Broadcom Inc. hiring",
+    "timestamp": "2026-06-25 05:39:43",
+    "weight": 3,
+    "unixSeconds": 1782346183,
+    "priorityScore": 1782605383
+  },
+  {
+    "id": "3abae353-ec20-4753-8c9e-2e8a13715aa9",
+    "type": "Result",
+    "message": "external",
+    "timestamp": "2026-06-26 03:41:04",
+    "weight": 2,
+    "unixSeconds": 1782425464,
+    "priorityScore": 1782598264
+  }
+]
