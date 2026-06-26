@@ -249,6 +249,55 @@ app.get('/', async (req, res) => {
   }
 });
 
+app.get('/api/priority', async (req, res) => {
+  await Log('backend', 'info', 'route', 'API Priority Inbox endpoint hit');
+  try {
+    const token = await getAuthToken();
+    const response = await fetch('http://4.224.186.213/evaluation-service/notifications', {
+      headers: { 'Authorization': `Bearer ${token}` }
+    });
+
+    if (!response.ok) {
+      throw new Error(`Failed to fetch notifications: ${response.statusText}`);
+    }
+
+    const { notifications } = await response.json();
+
+    const rankedNotifications = notifications.map(notif => {
+      const type = String(notif.Type || notif.type).toLowerCase();
+      const weight = WEIGHT_MAP[type] || 0;
+      const timestampString = notif.Timestamp || notif.timestamp;
+      const isoString = timestampString.replace(' ', 'T');
+      const timeMs = Date.parse(isoString) || Date.now();
+      const unixSeconds = Math.floor(timeMs / 1000);
+      const priorityScore = (weight * BOOST_SECONDS) + unixSeconds;
+
+      return {
+        id: notif.ID || notif.id,
+        type: notif.Type || notif.type,
+        message: notif.Message || notif.message,
+        timestamp: timestampString,
+        weight: weight,
+        priorityScore: priorityScore
+      };
+    });
+
+    rankedNotifications.sort((a, b) => b.priorityScore - a.priorityScore);
+    const top10 = rankedNotifications.slice(0, 10);
+
+    res.json({
+      success: true,
+      notifications: top10
+    });
+
+  } catch (error) {
+    res.status(500).json({
+      success: false,
+      error: error.message
+    });
+  }
+});
+
 app.listen(PORT, async () => {
   await Log('backend', 'info', 'config', `Priority Inbox Web Service listening on port ${PORT}`);
   console.log(`Priority Inbox Web Service listening on port ${PORT}`);
